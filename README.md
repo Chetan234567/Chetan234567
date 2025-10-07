@@ -1,3 +1,4 @@
+![logo](https://github.com/Chetan234567/Chetan234567/blob/main/github-header-banner.png)
 <h1 align="center">Hi 👋, I'm Chetan Badgujar</h1>
 <h3 align="center">A passionate FullStack Developer from India</h3>
  <img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/userupload/22212568/file/original-ff1e2347867631f39c5e5341cc22c0dd.gif" />
